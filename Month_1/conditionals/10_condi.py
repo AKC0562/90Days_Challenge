@@ -14,11 +14,11 @@ else:
 
 #2. Movie ticket pricing.
 # for normal sinle at a time 
-def ticket_price(age):
-    if age<18:
-        return 8
-    else:
-        return 12
+# def ticket_price(age):
+#     if age<18:
+#         return 8
+#     else:
+#         return 12
 # for multiple at a time
 def total_ticket_fair(no_tickets):
     total = 0
@@ -116,18 +116,34 @@ elif order.lower()=="large":
 else:
     print("No extra espresso shorts")
 
+
 #8. Password Strength Checker.
 
-# Problem: Check if a password is "Weak", 
-# "Medium", or "Strong". Criteria: < 6 chars (Weak),
-#  6-10 chars (Medium), >10 chars (Strong).
+password = input("Enter your password to check: ")
+
+if len(password) < 6:
+    print("Weak password \n Make it strong.")
+elif 10>len(password)>6:
+    print("Medium range \n Can be made more strong.")
+else:
+    print("Bravo \n Strong password.")
 
 #9. Leap Year Checker. 
 
-#Problem: Determine if a year is a leap year. 
-# (Leap years are divisible by 4, but not by 100 unless also divisible by 400).
+year = int(input("Enter the year: "))
+
+if year % 4 == 0:
+    print("It`s a leap year!!")
+else:
+    print("Bro its non-leap year.")
 
 #10.Pet Food Recommendation. 
 
-#Problem: Recommend a type of pet food based on the pet's species and age. 
-# (e.g., Dog: <2 years - Puppy food, Cat: >5 years - Senior cat food).
+pet = input("Enter your pet type: ")
+
+if pet.strip().lower() == "dog":
+    print("Dog food")
+elif pet.strip().lower() == "cat":
+    print("Cat food")
+elif pet.strip().lower() == "fish":
+    print("Fish grains")
